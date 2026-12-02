@@ -1,0 +1,15 @@
+TuroChamp Go is based on PyTuroChamp by Martin C. Doege:
+https://github.com/mdoege/PyTuroChamp
+
+PyTuroChamp's README declares the Python code public domain. The Go engine
+reimplements pyturochamp.py and includes the piece-square values from pst.py.
+The GPL-licensed opening book is not included.
+
+Reference fixtures were generated from upstream pyturochamp.py blob
+2ad24a08c9d5a2c15be19b04c17d3fb818378c29 and pst.py blob
+f2b34afbe0c2a185f0d028fff8549b7672cef437.
+
+Chess rules dependency: github.com/malbrecht/chess
+Copyright (c) 2012 Maarten Albrecht
+MIT License: https://github.com/malbrecht/chess/blob/master/LICENSE
+Its license is distributed with the dependency in the Go module cache.

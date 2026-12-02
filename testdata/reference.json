@@ -1,0 +1,574 @@
+[
+  {
+    "name": "start depth=1 q=7 pst=0",
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      9.2,
+      -9.200000000000003
+    ],
+    "move": "e2e3"
+  },
+  {
+    "name": "start depth=0 q=3 pst=0",
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "maxplies": 0,
+    "qplies": 3,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      9.2,
+      -9.200000000000003
+    ],
+    "move": "e2e3"
+  },
+  {
+    "name": "start depth=1 q=1 pst=0",
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "maxplies": 1,
+    "qplies": 1,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      9.2,
+      -9.200000000000003
+    ],
+    "move": "e2e3"
+  },
+  {
+    "name": "start depth=1 q=7 pst=5",
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 5,
+    "material": 0.0,
+    "positional": [
+      4.449999999999999,
+      -4.449999999999998
+    ],
+    "move": "e2e4"
+  },
+  {
+    "name": "black opening depth=1 q=7 pst=0",
+    "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      -9.200000000000003,
+      13.4
+    ],
+    "move": "e7e6"
+  },
+  {
+    "name": "black opening depth=0 q=3 pst=0",
+    "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+    "maxplies": 0,
+    "qplies": 3,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      -9.200000000000003,
+      13.4
+    ],
+    "move": "e7e6"
+  },
+  {
+    "name": "black opening depth=1 q=1 pst=0",
+    "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+    "maxplies": 1,
+    "qplies": 1,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      -9.200000000000003,
+      13.4
+    ],
+    "move": "e7e6"
+  },
+  {
+    "name": "black opening depth=1 q=7 pst=5",
+    "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 5,
+    "material": 0.0,
+    "positional": [
+      -4.449999999999998,
+      10.649999999999999
+    ],
+    "move": "e7e5"
+  },
+  {
+    "name": "CB Turing depth=1 q=7 pst=0",
+    "fen": "8/8/1KN5/8/3P4/3p4/P2k4/8 w - - 0 1",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 0,
+    "material": 4.0,
+    "positional": [
+      3.3,
+      0.5
+    ],
+    "move": "a2a4"
+  },
+  {
+    "name": "CB Turing depth=0 q=3 pst=0",
+    "fen": "8/8/1KN5/8/3P4/3p4/P2k4/8 w - - 0 1",
+    "maxplies": 0,
+    "qplies": 3,
+    "pstab": 0,
+    "material": 4.0,
+    "positional": [
+      3.3,
+      0.5
+    ],
+    "move": "a2a4"
+  },
+  {
+    "name": "CB Turing depth=1 q=1 pst=0",
+    "fen": "8/8/1KN5/8/3P4/3p4/P2k4/8 w - - 0 1",
+    "maxplies": 1,
+    "qplies": 1,
+    "pstab": 0,
+    "material": 4.0,
+    "positional": [
+      3.3,
+      0.5
+    ],
+    "move": "a2a4"
+  },
+  {
+    "name": "CB Turing depth=1 q=7 pst=5",
+    "fen": "8/8/1KN5/8/3P4/3p4/P2k4/8 w - - 0 1",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 5,
+    "material": 4.0,
+    "positional": [
+      4.549999999999999,
+      -0.9999999999999991
+    ],
+    "move": "b6c5"
+  },
+  {
+    "name": "promotion depth=1 q=7 pst=0",
+    "fen": "7k/1P3ppp/8/8/8/8/2K5/8 w - - 0 1",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 0,
+    "material": -2.0,
+    "positional": [
+      0.8999999999999995,
+      -1.0
+    ],
+    "move": "b7b8q"
+  },
+  {
+    "name": "promotion depth=0 q=3 pst=0",
+    "fen": "7k/1P3ppp/8/8/8/8/2K5/8 w - - 0 1",
+    "maxplies": 0,
+    "qplies": 3,
+    "pstab": 0,
+    "material": -2.0,
+    "positional": [
+      0.8999999999999995,
+      -1.0
+    ],
+    "move": "b7b8q"
+  },
+  {
+    "name": "promotion depth=1 q=1 pst=0",
+    "fen": "7k/1P3ppp/8/8/8/8/2K5/8 w - - 0 1",
+    "maxplies": 1,
+    "qplies": 1,
+    "pstab": 0,
+    "material": -2.0,
+    "positional": [
+      0.8999999999999995,
+      -1.0
+    ],
+    "move": "b7b8q"
+  },
+  {
+    "name": "promotion depth=1 q=7 pst=5",
+    "fen": "7k/1P3ppp/8/8/8/8/2K5/8 w - - 0 1",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 5,
+    "material": -2.0,
+    "positional": [
+      3.3999999999999995,
+      0.25
+    ],
+    "move": "b7b8q"
+  },
+  {
+    "name": "castling depth=1 q=7 pst=0",
+    "fen": "r1bqk1nr/pppp1ppp/1bn1p3/8/2BP4/4PN2/PPP2PPP/RNBQK2R w KQkq - 1 5",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      16.300000000000004,
+      -16.8
+    ],
+    "move": "b1c3"
+  },
+  {
+    "name": "castling depth=0 q=3 pst=0",
+    "fen": "r1bqk1nr/pppp1ppp/1bn1p3/8/2BP4/4PN2/PPP2PPP/RNBQK2R w KQkq - 1 5",
+    "maxplies": 0,
+    "qplies": 3,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      16.300000000000004,
+      -16.8
+    ],
+    "move": "b1c3"
+  },
+  {
+    "name": "castling depth=1 q=1 pst=0",
+    "fen": "r1bqk1nr/pppp1ppp/1bn1p3/8/2BP4/4PN2/PPP2PPP/RNBQK2R w KQkq - 1 5",
+    "maxplies": 1,
+    "qplies": 1,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      16.300000000000004,
+      -16.8
+    ],
+    "move": "b1c3"
+  },
+  {
+    "name": "castling depth=1 q=7 pst=5",
+    "fen": "r1bqk1nr/pppp1ppp/1bn1p3/8/2BP4/4PN2/PPP2PPP/RNBQK2R w KQkq - 1 5",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 5,
+    "material": 0.0,
+    "positional": [
+      18.05,
+      -16.549999999999997
+    ],
+    "move": "b1c3"
+  },
+  {
+    "name": "en passant depth=1 q=7 pst=0",
+    "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      -1.2999999999999994,
+      1.6
+    ],
+    "move": "e5d6"
+  },
+  {
+    "name": "en passant depth=0 q=3 pst=0",
+    "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+    "maxplies": 0,
+    "qplies": 3,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      -1.2999999999999994,
+      1.6
+    ],
+    "move": "e5d6"
+  },
+  {
+    "name": "en passant depth=1 q=1 pst=0",
+    "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+    "maxplies": 1,
+    "qplies": 1,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      -1.2999999999999994,
+      1.6
+    ],
+    "move": "e5d6"
+  },
+  {
+    "name": "en passant depth=1 q=7 pst=5",
+    "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 5,
+    "material": 0.0,
+    "positional": [
+      -1.5499999999999994,
+      2.1
+    ],
+    "move": "e5d6"
+  },
+  {
+    "name": "mate in one depth=1 q=7 pst=0",
+    "fen": "7k/5Q2/6K1/8/8/8/8/8 w - - 0 1",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 0,
+    "material": 10.0,
+    "positional": [
+      6.6,
+      -1.1000000000000005
+    ],
+    "move": "f7f8"
+  },
+  {
+    "name": "mate in one depth=0 q=3 pst=0",
+    "fen": "7k/5Q2/6K1/8/8/8/8/8 w - - 0 1",
+    "maxplies": 0,
+    "qplies": 3,
+    "pstab": 0,
+    "material": 10.0,
+    "positional": [
+      6.6,
+      -1.1000000000000005
+    ],
+    "move": "f7f8"
+  },
+  {
+    "name": "mate in one depth=1 q=1 pst=0",
+    "fen": "7k/5Q2/6K1/8/8/8/8/8 w - - 0 1",
+    "maxplies": 1,
+    "qplies": 1,
+    "pstab": 0,
+    "material": 10.0,
+    "positional": [
+      6.6,
+      -1.1000000000000005
+    ],
+    "move": "f7f8"
+  },
+  {
+    "name": "mate in one depth=1 q=7 pst=5",
+    "fen": "7k/5Q2/6K1/8/8/8/8/8 w - - 0 1",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 5,
+    "material": 10.0,
+    "positional": [
+      6.1,
+      1.3999999999999995
+    ],
+    "move": "f7e8"
+  },
+  {
+    "name": "capture tactics depth=1 q=7 pst=0",
+    "fen": "r2qkbnr/ppp2ppp/3p4/4N3/2BnP1b1/2N5/PPPP1PPP/R1BQ1RK1 b kq - 0 6",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 0,
+    "material": 1.0,
+    "positional": [
+      -16.500000000000004,
+      20.700000000000003
+    ],
+    "move": "g4d1"
+  },
+  {
+    "name": "capture tactics depth=0 q=3 pst=0",
+    "fen": "r2qkbnr/ppp2ppp/3p4/4N3/2BnP1b1/2N5/PPPP1PPP/R1BQ1RK1 b kq - 0 6",
+    "maxplies": 0,
+    "qplies": 3,
+    "pstab": 0,
+    "material": 1.0,
+    "positional": [
+      -16.500000000000004,
+      20.700000000000003
+    ],
+    "move": "g4d1"
+  },
+  {
+    "name": "capture tactics depth=1 q=1 pst=0",
+    "fen": "r2qkbnr/ppp2ppp/3p4/4N3/2BnP1b1/2N5/PPPP1PPP/R1BQ1RK1 b kq - 0 6",
+    "maxplies": 1,
+    "qplies": 1,
+    "pstab": 0,
+    "material": 1.0,
+    "positional": [
+      -16.500000000000004,
+      20.700000000000003
+    ],
+    "move": "g4d1"
+  },
+  {
+    "name": "capture tactics depth=1 q=7 pst=5",
+    "fen": "r2qkbnr/ppp2ppp/3p4/4N3/2BnP1b1/2N5/PPPP1PPP/R1BQ1RK1 b kq - 0 6",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 5,
+    "material": 1.0,
+    "positional": [
+      -17.5,
+      25.950000000000003
+    ],
+    "move": "g4d1"
+  },
+  {
+    "name": "random ply 6 depth=1 q=7 pst=0",
+    "fen": "1nbqkb1r/1ppppppp/r6n/p7/8/1P2P1P1/P1PP1P1P/RNBQKBNR w KQk - 1 4",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      15.4,
+      -14.799999999999999
+    ],
+    "move": "f1a6"
+  },
+  {
+    "name": "random ply 6 depth=0 q=3 pst=0",
+    "fen": "1nbqkb1r/1ppppppp/r6n/p7/8/1P2P1P1/P1PP1P1P/RNBQKBNR w KQk - 1 4",
+    "maxplies": 0,
+    "qplies": 3,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      15.4,
+      -14.799999999999999
+    ],
+    "move": "f1a6"
+  },
+  {
+    "name": "random ply 6 depth=1 q=1 pst=0",
+    "fen": "1nbqkb1r/1ppppppp/r6n/p7/8/1P2P1P1/P1PP1P1P/RNBQKBNR w KQk - 1 4",
+    "maxplies": 1,
+    "qplies": 1,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      15.4,
+      -14.799999999999999
+    ],
+    "move": "f1a6"
+  },
+  {
+    "name": "random ply 6 depth=1 q=7 pst=5",
+    "fen": "1nbqkb1r/1ppppppp/r6n/p7/8/1P2P1P1/P1PP1P1P/RNBQKBNR w KQk - 1 4",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 5,
+    "material": 0.0,
+    "positional": [
+      10.15,
+      -10.049999999999999
+    ],
+    "move": "f1a6"
+  },
+  {
+    "name": "random ply 12 depth=1 q=7 pst=0",
+    "fen": "1nbqkbr1/1p1ppp1p/r1p4n/p5p1/6B1/BP2P1P1/P1PP1P1P/RN1QK1NR w KQ - 0 7",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      16.400000000000002,
+      -16.6
+    ],
+    "move": "g4f3"
+  },
+  {
+    "name": "random ply 12 depth=0 q=3 pst=0",
+    "fen": "1nbqkbr1/1p1ppp1p/r1p4n/p5p1/6B1/BP2P1P1/P1PP1P1P/RN1QK1NR w KQ - 0 7",
+    "maxplies": 0,
+    "qplies": 3,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      16.400000000000002,
+      -16.6
+    ],
+    "move": "b1c3"
+  },
+  {
+    "name": "random ply 12 depth=1 q=1 pst=0",
+    "fen": "1nbqkbr1/1p1ppp1p/r1p4n/p5p1/6B1/BP2P1P1/P1PP1P1P/RN1QK1NR w KQ - 0 7",
+    "maxplies": 1,
+    "qplies": 1,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      16.400000000000002,
+      -16.6
+    ],
+    "move": "g4f3"
+  },
+  {
+    "name": "random ply 12 depth=1 q=7 pst=5",
+    "fen": "1nbqkbr1/1p1ppp1p/r1p4n/p5p1/6B1/BP2P1P1/P1PP1P1P/RN1QK1NR w KQ - 0 7",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 5,
+    "material": 0.0,
+    "positional": [
+      11.650000000000002,
+      -10.350000000000001
+    ],
+    "move": "g4f3"
+  },
+  {
+    "name": "random ply 24 depth=1 q=7 pst=0",
+    "fen": "1nb1kbr1/1p1pp2p/2q2p1n/p1p3p1/1rB3Q1/PP2P1P1/1BPP1P1P/RN2K1NR w KQ - 1 13",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      20.0,
+      -20.5
+    ],
+    "move": "g4f3"
+  },
+  {
+    "name": "random ply 24 depth=0 q=3 pst=0",
+    "fen": "1nb1kbr1/1p1pp2p/2q2p1n/p1p3p1/1rB3Q1/PP2P1P1/1BPP1P1P/RN2K1NR w KQ - 1 13",
+    "maxplies": 0,
+    "qplies": 3,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      20.0,
+      -20.5
+    ],
+    "move": "b1c3"
+  },
+  {
+    "name": "random ply 24 depth=1 q=1 pst=0",
+    "fen": "1nb1kbr1/1p1pp2p/2q2p1n/p1p3p1/1rB3Q1/PP2P1P1/1BPP1P1P/RN2K1NR w KQ - 1 13",
+    "maxplies": 1,
+    "qplies": 1,
+    "pstab": 0,
+    "material": 0.0,
+    "positional": [
+      20.0,
+      -20.5
+    ],
+    "move": "g4h5"
+  },
+  {
+    "name": "random ply 24 depth=1 q=7 pst=5",
+    "fen": "1nb1kbr1/1p1pp2p/2q2p1n/p1p3p1/1rB3Q1/PP2P1P1/1BPP1P1P/RN2K1NR w KQ - 1 13",
+    "maxplies": 1,
+    "qplies": 7,
+    "pstab": 5,
+    "material": 0.0,
+    "positional": [
+      16.750000000000004,
+      -14.500000000000002
+    ],
+    "move": "g4f3"
+  }
+]
